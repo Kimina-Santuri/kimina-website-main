@@ -665,3 +665,6 @@ pushing: KATA-2.0.0-macOS.zip present at the built size.
   home (invented Live sets, notebook, code projects) and `--requests-demo`, dark theme: nothing real shows.
 - Verified: build and check pass; ngome.html rendered at 390 px in WebKit (served over HTTP, animations off for the
   snapshot). Not verified: desktop render, a real phone.
+
+## 2026-11-30: Tech sorted by release date
+- User's request: Tech projects by release date, not the hand order. Each card has `released` (first public release, else the repo's creation date as the nearest record of a site's launch; Ngome = the day its page went up) and the loop sorts newest first (`sort(true, false, 'released')`, ties keep source order). New cards just need a `released` date.
