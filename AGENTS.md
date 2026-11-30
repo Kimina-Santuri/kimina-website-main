@@ -653,3 +653,15 @@ pushing: KATA-2.0.0-macOS.zip present at the built size.
   fake helper messages with locator names Build/Drop/Vocal in), so none of the user's music or sets show.
 - Verified: build and check pass; headless Brave (puppeteer-core in a temp folder) at 1280 px (Tech, Downloads) and a
   390 px mobile viewport (Tech): no page errors, scrollWidth = viewport. Not verified: a real phone.
+
+## 2026-11-30: Ngome on Tech, Kilele card updated
+- User's request: add Ngome (own Mac "HQ" app, private repo) and Kilele to the site. User's choices: Ngome as a showcase
+  with no download ("In development · not available yet"), screenshot of the Overview with demo data.
+- `site/ngome.njk` → `ngome.html` (under Tech, reuses `kata.css` classes): hero, What it does (9 points), Status with a
+  Contact link (`?topic=collaboration`). Tech card "Ngome" before Kilele → ngome.html. Kilele card text now mentions
+  notifications and the Ngome link (Kilele 0.4.0 released the same day).
+- Images: `images/ngome/ngome-overview.jpg` (1180×760) and `images/tech/ngome.jpg` (570×760 crop, 3:4 like the others,
+  native size; this display is 1x). Both from a test copy of Ngome run with `CFFIXED_USER_HOME` pointing at a made-up
+  home (invented Live sets, notebook, code projects) and `--requests-demo`, dark theme: nothing real shows.
+- Verified: build and check pass; ngome.html rendered at 390 px in WebKit (served over HTTP, animations off for the
+  snapshot). Not verified: desktop render, a real phone.
