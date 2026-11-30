@@ -641,3 +641,15 @@ kata.html updated for KATA 2.0 (Mac only; Windows stays on 1.0 in the same Drive
 new hero screenshot `images/kata/kata-light.jpg` (2.0, light theme, synthetic drum loop, 1600×909, `?v=2`),
 Downloads summary and Tech card text, `manuals/kata.html` regenerated from the 2.0 plugin. Drive checked before
 pushing: KATA-2.0.0-macOS.zip present at the built size.
+
+## 2026-11-30: Kipimo on Tech and Downloads
+- User's request: make a GitHub repo for Kipimo (own meter bar for Ableton Live) and add it to the website. Repo
+  github.com/Kimina-Santuri/kipimo (public, MIT, like Kilele), release v1.0.0 with Kipimo.zip (Apple Silicon, unsigned).
+- `site/tech.njk`: Kipimo card after KATA, "View on GitHub". `site/content/downloads/kipimo.md`: "KIPIMO", kind Mac
+  App, Download → releases/latest (new versions need no site change), How to install → the README section. Downloads
+  only, not in Works (a tool, like EIE Pro). Text from Kipimo's README.
+- `images/tech/kipimo.jpg` (720×960, 106 KB, `?v=1`): four meters stacked (loudness, waveform with bar numbers and
+  locators, spectrum with two resonances, stereo), from a window-only capture of a silent test run (synthetic loop,
+  fake helper messages with locator names Build/Drop/Vocal in), so none of the user's music or sets show.
+- Verified: build and check pass; headless Brave (puppeteer-core in a temp folder) at 1280 px (Tech, Downloads) and a
+  390 px mobile viewport (Tech): no page errors, scrollWidth = viewport. Not verified: a real phone.
