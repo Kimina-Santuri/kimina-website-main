@@ -9,8 +9,9 @@ bodyClass: kata-page
 animation: constellation
 pageStyle: kata.css?v=1
 socialImage: /images/kata/kata-light.jpg?v=2
-download_url: "https://drive.google.com/drive/folders/1xY74TMH165bzrz_JMNdISZcVzdIG4HfF?usp=sharing"
-version: 2.0.0
+mac_url: "https://github.com/Kimina-Santuri/kata/releases/latest/download/KATA-macOS.pkg"
+windows_url: "https://github.com/Kimina-Santuri/kata/releases/latest/download/KATA-Windows.zip"
+version: 2.3.0
 ---
 <main>
   <section class="kata-hero">
@@ -19,10 +20,11 @@ version: 2.0.0
       <h1>KATA<span>Cut. Shuffle. Play.</span></h1>
       <p class="kata-lede">KATA (Swahili for “cut”) chops a loop, or the sound of a video, into slices and plays them back as new patterns in time with your song. Drop a loop on it, press Shuffle until something hits, lock the steps you like and shuffle the rest.</p>
       <div class="kata-actions">
-        {% if download_url %}<a class="download-button" href="{{ download_url }}" target="_blank" rel="noopener">Download {{ version }} <span aria-hidden="true">↗</span></a>{% else %}<span class="kata-soon">Download coming soon</span>{% endif %}
+        <a class="download-button" href="{{ mac_url }}">Download {{ version }} for Mac <span aria-hidden="true">↓</span></a>
+        <a class="download-button" href="{{ windows_url }}">Windows <span aria-hidden="true">↓</span></a>
         <a class="download-button" href="manuals/kata.html">Manual</a>
       </div>
-      <p class="kata-meta">Free and open source · VST3 and CLAP<br>Mac: Apple Silicon and Intel, macOS 13 or later<br>Windows: version 1.0 (64-bit, audio loops only) is in the same folder</p>
+      <p class="kata-meta">Free and open source · VST3 and CLAP<br>Mac: Apple Silicon and Intel, macOS 13 or later<br>Windows: 64-bit, audio loops only, not tested on a Windows computer yet</p>
     </div>
     <figure class="kata-shot">
       <img src="images/kata/kata-light.jpg?v=2" width="1600" height="909" alt="The KATA 2.0 plugin window in its light theme: tabs for Main, Loops, FX and Video, a drum loop's waveform cut into eight slices, a sixteen-step pattern below it, a large orange Shuffle button with style choices, eight pads, WAV, MIDI and MP4 drag tiles, and a constellation of stars on the right joined by lines that trace the pattern">
@@ -33,6 +35,8 @@ version: 2.0.0
   <section class="kata-section" aria-labelledby="kata-what">
     <h2 id="kata-what">What it does</h2>
     <ul class="kata-features">
+      <li><strong>New in 2.3: a video for every loop</strong>Each loop can be its own video, and the picture follows the loop that's playing (Mac only).</li>
+      <li><strong>New in 2.3: crop and move loops</strong>Drag the handles at either end of the waveform to crop a loop. Drag a loop onto another slot to move it.</li>
       <li><strong>New in 2.0: four loops</strong>Load up to four loops and KATA slices them together, matched to your song's tempo and key, each with its own level and shift.</li>
       <li><strong>New in 2.0: effect buses</strong>Send any step to bus A or B. Each bus is a rack of filter, drive, crush, delay and reverb that you switch on or off and drag into any order.</li>
       <li><strong>New in 2.0: video effects</strong>Flash, invert, punch, shake, colour split, pixel and mono pulse with every hit, on screen, in the Float window and in video bounces.</li>
@@ -43,7 +47,7 @@ version: 2.0.0
       <li><strong>Lock and shuffle</strong>Right-click a step to lock it. Shuffle rolls the rest. The History strip brings back any of the last eight patterns.</li>
       <li><strong>Feel</strong>Swing, Skip, Drift, Wobble and Tight change how the pattern breathes while it plays. Each step can repeat, change pitch, play backwards or fade.</li>
       <li><strong>Constellation</strong>Every slice is a star and the pattern is drawn as lines between them. Click a star to hear it; drag it onto a step, or onto another star to swap them.</li>
-      <li><strong>Slice a video</strong>Drop an MP4 or MOV (up to two minutes, Mac only). The picture follows whatever slice plays. Float opens it in its own window, ready for a projector.</li>
+      <li><strong>Slice a video</strong>Drop an MP4 or MOV (up to five minutes, Mac only). The picture follows whatever slice plays. Float opens it in its own window, ready for a projector.</li>
       <li><strong>Bounce</strong>Render 1 to 16 bars as a WAV and, for a video, an MP4 with the picture re-cut to match.</li>
       <li><strong>Play it yourself</strong>Every slice is on a key from C1 up. In Hold mode the pattern runs only while you hold a key below C1.</li>
       <li><strong>Made for laptops</strong>Light and dark themes, and the window at 100, 125 or 150 %.</li>
@@ -54,11 +58,11 @@ version: 2.0.0
     <h2 id="kata-install">Install on a Mac</h2>
     <div>
       <ol class="kata-steps">
-        <li>Unzip the download and copy <code>KATA.vst3</code> to <code>~/Library/Audio/Plug-Ins/VST3/</code> and <code>KATA.clap</code> to <code>~/Library/Audio/Plug-Ins/CLAP/</code> (in Finder: Go › Go to Folder…).</li>
-        <li>KATA is free and unsigned, so macOS blocks it after downloading. Open Terminal and paste:<br><code>xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/VST3/KATA.vst3</code><br><code>xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/CLAP/KATA.clap</code></li>
+        <li>Open <code>KATA-macOS.pkg</code>. KATA is free and unsigned, so macOS blocks it: go to System Settings › Privacy &amp; Security, click Open Anyway, then open it again. It needs no admin password.</li>
+        <li>Choose VST3 for Ableton Live. CLAP is optional.</li>
         <li>Rescan plug-ins in your host (in Live: Settings › Plug-Ins › Rescan). KATA is an instrument: put it on a MIDI track.</li>
       </ol>
-      <p class="kata-note">The download includes a README with these steps, the manual and the full source code. Updating from 1.0: copy the new files over the old ones; sets made with 1.0 open in 2.0 and sound the same. On Windows, KATA 1.0 is in the same folder: copy the two files into your VST3 and CLAP folders (audio loops only).</p>
+      <p class="kata-note">Prefer to copy the files yourself? The zip, the full source code and every version are on <a href="https://github.com/Kimina-Santuri/kata/releases/latest" target="_blank" rel="noopener">GitHub</a>. Sets made with earlier versions open in 2.3. On Windows, unzip and follow the README.</p>
     </div>
   </section>
 

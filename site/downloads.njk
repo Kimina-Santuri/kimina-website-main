@@ -18,6 +18,7 @@ animation: grid
         <div><p class="section-label">{{ item.data.kind }}</p><h2>{{ item.data.title }}</h2><p>{{ item.data.summary }}</p></div>
         <div class="download-actions">
           {% if item.data.manual_url %}<a class="download-button" href="{{ item.data.manual_url }}">{{ item.data.manual_label or "Manual" }}</a>{% endif %}
+          {% for file in item.data.files %}<a class="download-button" href="{{ file.url }}" aria-label="{% if file.label == 'Download' %}Download {{ item.data.title }}{% else %}Download {{ item.data.title }} for {{ file.label }}{% endif %}">{{ file.label }} <span aria-hidden="true">↓</span></a>{% endfor %}
           <a class="download-button" href="{{ item.data.external_url }}" target="_blank" rel="noopener">{{ item.data.external_label }} <span aria-hidden="true">↗</span></a>
         </div>
       </article>
