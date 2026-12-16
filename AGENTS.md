@@ -678,8 +678,8 @@ pushing: KATA-2.0.0-macOS.zip present at the built size.
 
 ## 2026-12-16: every download on GitHub (user's request)
 - KIMINA PLUGINS, KATA and SIGNAL FORMS moved from Google Drive to releases in three new public repos: `Kimina-Santuri/kimina-plugins`
-  (v0.4.0), `kata` (v2.3.0), `signal-forms` (v1.0). The repos hold only a README, the GPL licence (not SIGNAL FORMS, which has none chosen) and
-  a picture; the source is `Source.zip` on each plugin release. The Drive folders stay up for links already shared.
+  (v0.4.0), `kata` (v2.3.0), `signal-forms` (v1.0). The repos hold only a README, the GPL licence and
+  a picture (not SIGNAL FORMS); the source is `Source.zip` on each plugin release. The Drive folders stay up for links already shared.
 - Release files have fixed names without a version, so `releases/latest/download/<name>` always gives the newest and the site needs
   no link change for a new version.
 - Download entries may set `files:` (a list of `label` + `url`); each becomes a direct button before the GitHub one. It isn't in the CMS
