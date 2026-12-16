@@ -77,7 +77,7 @@ Every page includes the dependency-free Web Audio stellar drone from `stellar-pl
 - `site/content/residencies/bwaku-crew.md` is the user-supplied Bwaku Crew collaboration/residency entry. Its images are in `images/uploads/bwaku-crew/`.
 - `site/content/downloads/signal-forms.md` is the SIGNAL FORMS collection: five Max for Live effects for reshaping time, texture and resonance. It links to the user-provided Google Drive folder and is included in Works as an instrument.
 - The verified local SIGNAL FORMS devices are KIMINA BLOOM, DUST, FRACTURE, LOOM and TIDE. Do not add technical or commercial claims beyond the user-supplied entry or verified device files.
-- `site/content/downloads/kimina-plugins.md` is KIMINA PLUGINS: eight free GPL VST3/CLAP effects (HALO, NEBULA, SPECTRA, TIDE, DUST, FRACTURE, BLOOM, LOOM), universal macOS and 64-bit Windows builds (0.3.0, 2026-10-23). It links to the user-supplied Google Drive folder holding both zips and to the hosted manuals, and is included in Works as an instrument.
+- `site/content/downloads/kimina-plugins.md` is KIMINA PLUGINS: eight free GPL VST3/CLAP effects (since 0.4.0 UKUMBI, WINGU, BARAFU, WIMBI, VUMBI, VUNJA, CHANUA, SUKA; before: HALO, NEBULA, SPECTRA, TIDE, DUST, FRACTURE, BLOOM, LOOM), universal macOS and 64-bit Windows builds. It links to the user-supplied Google Drive folder holding both zips and to the hosted manuals, and is included in Works as an instrument.
 - `manuals/` holds the plugin manuals. They are generated in `~/Documents/KIMINA PLUGINS` (`cargo run -p manuals`) and copied here; do not hand-edit them. Plugins and manuals link back to `https://kimina.co.ke/manuals/`.
 - Download entries may set optional `manual_url`/`manual_label`, rendered as a second button before the download button.
 
@@ -668,3 +668,10 @@ pushing: KATA-2.0.0-macOS.zip present at the built size.
 
 ## 2026-11-30: Tech sorted by release date
 - User's request: Tech projects by release date, not the hand order. Each card has `released` (first public release, else the repo's creation date as the nearest record of a site's launch; Ngome = the day its page went up) and the loop sorts newest first (`sort(true, false, 'released')`, ties keep source order). New cards just need a `released` date.
+
+## 2026-12-16: KIMINA PLUGINS 0.4.0, Swahili names (pushed)
+- User's request: rename the plugins in Swahili. Changed here: the Downloads summary, the Tech card (text, alt, image `?v=3`) and
+  `manuals/` (regenerated; the old pages such as `halo.html` now forward to the new ones, so old links keep working).
+- `images/tech/kimina-plugins.jpg`: UKUMBI in the new design, drawn by the plugin's own off-screen renderer (no window capture).
+- The user put both 0.4.0 zips in the Drive folder first; names and byte sizes checked against `dist/` from the public link before pushing.
+- SIGNAL FORMS (the Max for Live devices BLOOM, DUST, FRACTURE, LOOM, TIDE) keep their names.

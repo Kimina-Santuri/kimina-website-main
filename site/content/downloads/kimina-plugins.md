@@ -7,7 +7,7 @@ title: KIMINA PLUGINS
 date: 2026-10-23
 kind: VST3 / CLAP Plugins
 summary: |-
-  Eight tempo-aware effects for Mac (Apple Silicon and Intel) and Windows: HALO, NEBULA, SPECTRA, TIDE, DUST, FRACTURE, BLOOM and LOOM. Free and open source.
+  Eight tempo-aware effects for Mac (Apple Silicon and Intel) and Windows: UKUMBI (was HALO), WINGU (NEBULA), BARAFU (SPECTRA), WIMBI (TIDE), VUMBI (DUST), VUNJA (FRACTURE), CHANUA (BLOOM) and SUKA (LOOM). Free and open source.
 external_url: https://drive.google.com/drive/folders/1s-vlSMZbuYtpMJop8QhUM4y2WpUVk-C4?usp=sharing
 external_label: Google Drive
 manual_url: manuals/index.html
