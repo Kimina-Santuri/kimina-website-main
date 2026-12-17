@@ -685,3 +685,4 @@ pushing: KATA-2.0.0-macOS.zip present at the built size.
 - Download entries may set `files:` (a list of `label` + `url`); each becomes a direct button before the GitHub one. It isn't in the CMS
   forms, but both CMSs keep it when an entry is saved. Works still links to `external_url` (the repo).
 - `kata.html`: 2.3.0, Mac installer steps, Windows 2.3 without video; `manuals/kata.html` is now the 2.3 manual.
+- 2026-12-17: Push 2 × Traktor got a release (`v1.0.0`, `Push2-Traktor.zip`) and a Mac button the same way.
