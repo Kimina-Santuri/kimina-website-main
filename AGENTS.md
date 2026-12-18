@@ -697,3 +697,6 @@ pushing: KATA-2.0.0-macOS.zip present at the built size.
 - Same day (user's request): `images/tech/kimina-plugins.jpg` is now PUNJE in light and dark (`?v=4`, new alt text), drawn by the
   plugin's own off-screen renderer (test `punje-showcase` in KIMINA PLUGINS: starter tone, a full cloud of grains, five lines), composed
   at 720×960 like the UKUMBI one. 910b13e pushed, deploy succeeded, live image matches byte for byte.
+- 2026-12-18 (user's request): the card image is now close-ups instead of the whole window (`?v=5`, new alt): the grain part of the
+  waveform (x 40–1000, y 222–527 of the 2× render) in light and dark, and the upper constellation (LFOs to Follow → Position…Level)
+  light and dark side by side. 253a010 pushed, deploy succeeded, live image matches.
