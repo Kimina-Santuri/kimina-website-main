@@ -5588,8 +5588,8 @@ function start(seed, built) {
   cam.stay = onSliders;
   exp.want = null;
   render(startAt);
-  /* Full strength on the map; quieter behind a page's text. */
-  canvas.style.opacity = SITE.chart ? '1' : '0.4';
+  /* Half strength on the home page (so the text leads), full on the sliders page, quieter behind a page's text. */
+  canvas.style.opacity = SITE.page === 'home' ? '0.5' : SITE.chart ? '1' : '0.4';
   if (frozen) return;
   startedAt = performance.now();
   lastDraw = startedAt;

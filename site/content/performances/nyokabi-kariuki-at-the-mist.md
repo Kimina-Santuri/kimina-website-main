@@ -20,7 +20,7 @@ address: []
 description: Performance at The Mist
 summary: Farewell Performance for Nyokabi Kariuki at The Mist
 additional_summary: ""
-lead_image: images/uploads/nyokabi-kariuki-at-the-mist/nk-mist-1788298040152.png
+lead_image: images/uploads/nyokabi-kariuki-at-the-mist/nk-mist-1788298040152.jpg
 lead_alt: "Black-and-white poster for Nyokabi Kariũki live at The Mist, 8 August 2026, 7pm till late, The Mall basement, Westlands, Nairobi, with support from Ng'at Maler b2b naisiS, Kimina and Coco Em: an experimental music night"
 lead_caption: Event Poster
 story_heading: Performance
@@ -29,10 +29,6 @@ external_url: ""
 external_label: ""
 gallery_title: ""
 gallery:
-  - src: images/uploads/nyokabi-kariuki-at-the-mist/nk-mist-1788298040152.png
-    alt: "Black-and-white poster for Nyokabi Kariũki live at The Mist, 8 August 2026, 7pm till late, The Mall basement, Westlands, Nairobi, with support from Ng'at Maler b2b naisiS, Kimina and Coco Em: an experimental music night"
-    caption: Poster
-    wide: false
   - src: images/uploads/nyokabi-kariuki-at-the-mist/img-7701-2-jpg.jpg
     alt: Kimina playing at the decks in The Mist's basement while UNJUST performs behind them, foil-draped wall and graffiti in the background
     caption: ""

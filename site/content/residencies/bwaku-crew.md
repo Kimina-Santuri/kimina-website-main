@@ -23,8 +23,8 @@ description: |-
 summary: |-
   BWAKU CREW ASSEMBLED 🇰🇪 🇬🇧 🇬🇭
   Bwaku Crew was a collaboration between Kenyan, Ghanian and UK Artists in order to further collaboration and knowledge sharing.
-image: images/uploads/bwaku-crew/bwaku-crew.png
-image_alt: bwaku crew assembled
+image: images/uploads/bwaku-crew/bwaku-crew.jpg
+image_alt: "Bwaku Crew assembled in a studio lined with speaker cabinets: five musicians pose with a violin bow, microphone and drumsticks, a keyboard and tambourine, a long gourd horn and an electric guitar"
 story_heading: Bwaku Crew
 hero_meta:
   - Bwaku Crew
@@ -33,20 +33,12 @@ external_url: https://drive.google.com/drive/folders/1fV4mUVII_zKIFgPOXw3hohHiZ3
 external_label: Residency Media
 gallery_title: ""
 gallery:
-  - src: images/uploads/bwaku-crew/bwaku-crew-2.png
-    alt: ""
-    caption: ""
-    wide: false
-  - src: images/uploads/bwaku-crew/bwaku-crew-3.png
-    alt: ""
-    caption: ""
-    wide: false
-  - src: images/uploads/bwaku-crew/bwaku-crew-1788281324878.png
-    alt: ""
+  - src: images/uploads/bwaku-crew/bwaku-crew-2.jpg
+    alt: "Bright blue poster: Bwaku Crew presents After Party at The Mist, with Hadie, Kimina, Maganda Shakul, Mina & Bryte, Nabalayo, Ng'at Maler and SnSe, 1 November, 10pm to 5am, free entry, UK/Kenya Season 2025"
     caption: ""
     wide: false
   - src: images/uploads/bwaku-crew/img-4028.jpeg
-    alt: ""
+    alt: "The five Bwaku Crew musicians smiling with their instruments in the studio: violin bow, drumsticks and microphone, keyboard and tambourine, gourd horn and electric guitar"
     caption: ""
     wide: false
 credits: []

@@ -30,7 +30,7 @@ external_label: ""
 gallery_title: ""
 gallery:
   - src: images/uploads/zahabu-sundowner-2026/whatsapp-image-2026-11-25-at-14-44-44.jpeg
-    alt: ""
+    alt: "Kimina in headphones and a ZAHABU T-shirt mixing on Pioneer DJ decks in front of a painted mural"
     caption: Me!
     wide: false
 credits: []
