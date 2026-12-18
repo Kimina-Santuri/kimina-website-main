@@ -116,11 +116,10 @@ The service order is:
 - `images/favicon.svg`: white-square `K.` favicon used on every page
 - `images/og-portfolio.jpg`: 1200 × 630 social-sharing card used by current metadata
 - `tools/generate_og.py`: deterministic generator for the current social card
-- `images/about.jpg`: original About portrait; preserve it
+- `images/about.jpg`: removed 2026-12-18 (unused; in git history and the Bin)
 - `images/about/about-web.jpg`: optimized portrait used beside the About biography; preserve it
 - `images/about/`: seven user-supplied photographs used by the About portrait and gallery; preserve their natural proportions and descriptive alt text
-- `images/sound-tech.jpg`: original Sound Tech photograph; preserve it
-- `images/sound-tech-web.jpg`: optimized image used by the service card
+- `images/sound-tech.jpg`, `sound-tech-web.jpg`: removed 2026-12-18 (Bookings uses `images/services/`; in git history)
 
 The remaining service images are already optimized JPEG assets. Prefer existing images unless the user requests replacements.
 
@@ -707,3 +706,30 @@ pushing: KATA-2.0.0-macOS.zip present at the built size.
   finish a mix"); `manuals/maliza.html` and the regenerated `manuals/index.html` copied from the plugins workspace (generator
   intro now says "…a granular instrument and a mix-bus finisher"; MALIZA's manual got a paragraph on its black-hole display).
   The Tech picture is still the PUNJE close-ups. Build + check passed (47 pages); deployed; live pages checked with curl.
+
+## 2026-12-18: housekeeping (b92f0be)
+
+- User: "shrink the images, remove unused photos, the updates and check for inconsistencies, duplicates or things in the wrong
+  place", then "make the about page items centered", then "make the landing page orrery a bit faded… like 50%".
+- Photos: every tracked JPEG/PNG over 350 KB or with GPS re-encoded with macOS ImageIO (upright, 1600 px long side, quality 0.7,
+  no metadata; mean brightness compared before/after, no black frames; poster text checked by eye): 37 files, 73.6 MB → 16 MB.
+  GPS was in 10 photos (SMEM, Bwaku img-4028); none now. Bwaku and Nyokabi PNGs became `.jpg` (entries updated). The two Moov
+  photos kept (re-encoding made them bigger). Pages' photo weight: About ~18 → ~3 MB, Kilele 18 → 2.5, SMEM 17 → ~5.5, Bwaku 13 → 0.8.
+  GitHub Pages caches images 4 h, so unrenamed photos refresh within 4 h of the push.
+  **Future uploads:** /admin resizes to 2400 px but keeps PNGs and phone metadata; shrink big uploads the same way.
+- Removed (copies in `~/.Trash/kimina-website-unused-photos-2026-12-18`, and in git history): old service photos (dj-coaching,
+  mixing-mastering, songwriting-feedback, studio-consultation, workstation, workstation-web = copy of an About photo, studio =
+  copy of an About photo), about.jpg, og-image.jpg, sound-tech(-web).jpg, nk-mist.png (copy), two unused Nyokabi WhatsApp images,
+  Bwaku `bwaku-crew-1788281324878.png` (byte copy shown twice) and `bwaku-crew-3` (Instagram screenshot of img-4028). The Nyokabi
+  poster no longer repeats as the first gallery photo (it is the lead). `favicon.ico` kept (browsers ask for it).
+- Alt text added: Bwaku lead + two gallery photos, the Zahabu "Me!" photo. Music covers keep `alt=""` (title beside them).
+- Removed the stale root copies of works, performances, residencies, downloads, kilele-performance and smem-residency `.html`
+  (pre-Eleventy leftovers; Eleventy's input is `site/`, Pages deploys `_site`).
+- Eleventy 3.1.8, yaml 2.9.1, markdown-it 15.1.0 + `npm audit fix` (semver): `_site` byte-identical before/after; audit 0.
+- About: `.about-main` centred like Bookings (`calc(100% - 360px)`, `margin:0 auto`); gallery heading and captions centred; a lone
+  photo before a wide one is centred (`:has`). `landing.css?v=universe4b`.
+- Home orrery at opacity 0.5 (other pages 0.4, the sliders page 1): changed in `alien-orrery/tools/site_layer.js` (uncommitted
+  there) and regenerated; only that line differs. `orrery.js?v=universe8a`.
+- Verified: build + check (47 pages); headless Brave at 1440 and 390 px: About column 240/240, all 7 gallery photos load, no
+  horizontal scroll, no page errors; home canvas opacity 0.5; live CSS/JS checked after deploy. Not verified: a real phone.
+- Left alone: the sample music entries (local only, excluded on purpose).
