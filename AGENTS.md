@@ -728,8 +728,8 @@ pushing: KATA-2.0.0-macOS.zip present at the built size.
 - Eleventy 3.1.8, yaml 2.9.1, markdown-it 15.1.0 + `npm audit fix` (semver): `_site` byte-identical before/after; audit 0.
 - About: `.about-main` centred like Bookings (`calc(100% - 360px)`, `margin:0 auto`); gallery heading and captions centred; a lone
   photo before a wide one is centred (`:has`). `landing.css?v=universe4b`.
-- Home orrery at opacity 0.5 (other pages 0.4, the sliders page 1): changed in `alien-orrery/tools/site_layer.js` (uncommitted
-  there) and regenerated; only that line differs. `orrery.js?v=universe8a`.
+- Home orrery at opacity 0.25 (user: "75% transparent"; first 0.5; other pages 0.4, the sliders page 1): changed in `alien-orrery/tools/site_layer.js` (uncommitted
+  there) and regenerated; only that line differs; committed and pushed in alien-orrery. `orrery.js?v=universe8b`.
 - Verified: build + check (47 pages); headless Brave at 1440 and 390 px: About column 240/240, all 7 gallery photos load, no
   horizontal scroll, no page errors; home canvas opacity 0.5; live CSS/JS checked after deploy. Not verified: a real phone.
 - Left alone: the sample music entries (local only, excluded on purpose).
